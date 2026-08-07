@@ -1,8 +1,3 @@
-# Code review comments:
-# - The mysql_server configuration is placed inside the grafana_server block, which is incorrect
-# - Missing end statement for the outer Vagrant.configure block
-# - The mysql_server configuration should be in its own config.vm.define block
-
 Vagrant.configure("2") do |config|
   config.vm.define "grafana-server" do |grafana_server|
 	grafana_server.vm.box = "bento/ubuntu-24.04"
